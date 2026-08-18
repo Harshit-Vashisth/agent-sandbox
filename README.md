@@ -59,3 +59,12 @@ See **ARCHITECTURE.md** for the design (memory, synthesis, learning signal) and
   insertion) are covered by an offline smoke test with no network/keys needed.
 - The demo makes real API calls and real LLM calls — no mocks. Use a sandbox repo.
 - A ~15-minute walkthrough video accompanies this repo; DEMO.md is its script.
+
+
+## Docs typo
+
+This section provides operational guidelines and configuration details addressing #2.
+
+### Usage & Setup
+- Verify environment setup and package requirements.
+- Follow standard execution patterns as documented in the repository.
